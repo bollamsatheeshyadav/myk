@@ -1,0 +1,61 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.container {
+  width: 420px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #ffffff, #eef5ff);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0078d4;
+}
+
+.formGroup {
+  margin-bottom: 15px;
+
+  label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+  }
+
+  input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.2s;
+  }
+
+  input:focus, select:focus, textarea:focus {
+    border-color: #0078d4;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0,120,212,0.3);
+  }
+}
+
+.saveButton {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #0078d4, #00b4ff);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.saveButton:hover {
+  transform: scale(1.05);
+}

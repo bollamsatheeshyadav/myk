@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "quicklinks-client-side-solution",
+    "id": "95fda7e5-2f4c-4efb-b0ee-cab61242b617",
+    "version": "1.0.0.1",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "quicklinks description"
+      },
+      "longDescription": {
+        "default": "quicklinks description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "quicklinks Feature",
+        "description": "The feature that activates elements of the quicklinks solution.",
+        "id": "4c36ca09-d099-4df9-a65a-3a76ce110a0f",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/quicklinks.sppkg"
+  }
+}

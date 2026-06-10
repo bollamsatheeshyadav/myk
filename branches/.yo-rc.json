@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.8",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "branches",
+    "libraryId": "f1171008-ca91-4c3f-a7ad-c43880470e6a",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "branches",
+    "solutionShortDescription": "branches description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

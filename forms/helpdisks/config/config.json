@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "helpdisks-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/helpdisks/HelpdisksWebPart.js",
+          "manifest": "./src/webparts/helpdisks/HelpdisksWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "HelpdisksWebPartStrings": "lib/webparts/helpdisks/loc/{locale}.js"
+  }
+}

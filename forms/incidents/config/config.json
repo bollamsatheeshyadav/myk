@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "inciidents-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/inciidents/InciidentsWebPart.js",
+          "manifest": "./src/webparts/inciidents/InciidentsWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "InciidentsWebPartStrings": "lib/webparts/inciidents/loc/{locale}.js"
+  }
+}

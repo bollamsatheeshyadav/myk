@@ -1,0 +1,63 @@
+import * as React from 'react';
+import * as ReactDom from 'react-dom';
+import { Version } from '@microsoft/sp-core-library';
+import {
+  IPropertyPaneConfiguration,
+  PropertyPaneTextField
+} from '@microsoft/sp-property-pane';
+import { BaseClientSideWebPart } from '@microsoft/sp-webpart-base';
+
+//import * as strings from 'QuicklinksWebPartStrings';
+import Quicklinks from './components/Quicklinks';
+import { IQuicklinksProps } from './components/IQuicklinksProps';
+
+export interface IQuicklinksWebPartProps {
+  description: string;
+}
+
+export default class QuicklinksWebPart extends BaseClientSideWebPart<IQuicklinksWebPartProps> {
+
+  public render(): void {
+
+    const element: React.ReactElement<IQuicklinksProps> = React.createElement(
+      Quicklinks,
+      {
+        description: this.properties.description,
+        context: this.context
+      }
+    );
+
+    ReactDom.render(element, this.domElement);
+  }
+
+  protected onDispose(): void {
+    ReactDom.unmountComponentAtNode(this.domElement);
+  }
+
+  protected get dataVersion(): Version {
+    return Version.parse('1.0');
+  }
+
+  protected getPropertyPaneConfiguration(): IPropertyPaneConfiguration {
+
+    return {
+      pages: [
+        {
+          header: {
+            description: "Quick Links WebPart Settings"
+          },
+          groups: [
+            {
+              groupName: "Basic Settings",
+              groupFields: [
+                PropertyPaneTextField('description', {
+                  label: "WebPart Description"
+                })
+              ]
+            }
+          ]
+        }
+      ]
+    };
+  }
+}

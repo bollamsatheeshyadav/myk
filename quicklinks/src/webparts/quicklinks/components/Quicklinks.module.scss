@@ -1,0 +1,35 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.quickLinksContainer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); // 2 cards per row
+  gap: 12px;
+  padding: 8px;
+  max-width: 320px; // controls layout width
+  margin: auto;
+  background-color: antiquewhite;
+}
+
+.quickButton {
+  height: 65px;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Orange professional gradient */
+  background: linear-gradient(135deg, #ff8c00, #e65100);
+
+  transition: all 0.25s ease;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+.quickButton:hover {
+  background: linear-gradient(135deg, #005a9e, #003f6b);
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.3);
+}
